@@ -1,0 +1,5 @@
+./collectors/out
+./out
+.env
+.venv
+.idea
